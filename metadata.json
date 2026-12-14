@@ -1,0 +1,6 @@
+{
+  "name": "Northstar HR — Employee Management System",
+  "description": "A complete frontend Employee Management System with role-based Admin and Employee portals, live camera attendance verification, leave workflows, analytics reports, and LocalStorage persistence.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
